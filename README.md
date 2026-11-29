@@ -1,7 +1,6 @@
 <div align="center">
-### AstaraAC
-
-### Security Beyond Detection.
+  
+### astaraac
 
 An advanced security ecosystem for anti-cheat detection,
 PC forensics and server protection.
