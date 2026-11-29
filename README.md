@@ -1,8 +1,4 @@
-
 <div align="center">
-
-<img src="assets/images/astaraac-logo.png" width="110" alt="AstaraAC Logo">
-
 # AstaraAC
 
 ### Security Beyond Detection.
@@ -52,13 +48,5 @@ AstaraAC release channels when available.
 **Created by Resurect**
 
 [GitHub](https://github.com/resurect63)
-
-</div>
-
----
-
-<div align="center">
-
-**ASTARAAC — Security Beyond Detection.**
 
 </div>
